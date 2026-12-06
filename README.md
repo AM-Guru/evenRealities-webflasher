@@ -1090,7 +1090,7 @@ and both routes receive read-only liveness verification.
 
 ## Firmware archive
 
-The archive builder offers all 16 official G2 releases represented by the
+The archive builder offers all 21 official G2 releases represented by the
 evidence included in this repository. It also verifies and archives every R1 Secure DFU package
 exposed by the authenticated compatibility API, with exact CDN size, MD5,
 SHA-256, application, and signed init-packet pins:
@@ -1099,13 +1099,16 @@ SHA-256, application, and signed init-packet pins:
 2.0.1.14  2.0.3.20  2.0.5.12  2.0.6.14
 2.0.7.16  2.0.8.20  2.0.9.20  2.1.1.8
 2.1.1.12  2.2.0.24  2.2.4.34  2.2.6.10
-2.2.7.14  2.2.8.4  2.2.9.22
+2.2.7.14  2.2.8.4  2.2.9.22  2.2.10.10
+2.3.0.24  2.3.2.14  2.4.0.24  2.4.1.4  2.5.0.14
 ```
 
 ```text
 R1: 2.0.3.0013  2.0.5.0004  2.0.6.0005  2.0.7.0004
     2.0.8.0012  2.2.0.0014  2.2.4.0003  2.2.5.0005
     2.2.6.0009  2.2.7.0005  2.2.8.0002  2.2.9.0003
+    2.3.0.0005  2.3.2.0007  2.3.2.0008  2.4.1.0002
+    2.5.0.0005
 ```
 
 It uses the firmware packages already included under `public/` as its local

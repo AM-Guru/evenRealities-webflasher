@@ -12,6 +12,33 @@
 
 export const TEMPLE_FLASH_TARGETS = Object.freeze([
   Object.freeze({
+    imageSha256: "f6a55cd1826634830cf054897c9e8dbfa56705054db7e71bafaef1af608b652e",
+    mainSha256: "9cdff7b287143c97ab47defa8f39a13b9aa5899c0b2847420770861d28ebffd9",
+    mainBytes: 3808116,
+    version: "2.5.0.14",
+    reportedVersion: "2.5.0.14",
+    label: "Stock Even Realities G2 2.5.0.14",
+    hardwareValidated: false,
+  }),
+  Object.freeze({
+    imageSha256: "1706cf2fecf787a101a97e0abeb7646b55a5964cbcf1cb1c2015564d48bbe306",
+    mainSha256: "2c158cad4ebf494bde29d142ce7f3c0e2158a41a333156fbd55726851d6274dc",
+    mainBytes: 3714792,
+    version: "2.4.1.4",
+    reportedVersion: "2.4.1.4",
+    label: "Stock Even Realities G2 2.4.1.4",
+    hardwareValidated: false,
+  }),
+  Object.freeze({
+    imageSha256: "363198f8d543a5c1181d8a213e9077285cb865700a1885c8dc7c1b9324fd0e05",
+    mainSha256: "33f9eb7a47f996b8bcf34ac9df8bc2f7b698a6512cbf370d25b3215ad0dde298",
+    mainBytes: 3700100,
+    version: "2.4.0.24",
+    reportedVersion: "2.4.0.24",
+    label: "Stock Even Realities G2 2.4.0.24",
+    hardwareValidated: false,
+  }),
+  Object.freeze({
     imageSha256: "26b6067665a441b779c47f6b95427b8b4bb5f502aaf527466dadce628aeb00b2",
     mainSha256: "d6d29ec6a6d7d3f7e0abb260c54493e2e5dd0ed978346dc41061ee6522d40fc6",
     mainBytes: 3922636,

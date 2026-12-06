@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "device": "Even Realities R1",
+  "version": "2.4.1.0002",
+  "channel": "official",
+  "trust": "official-pinned",
+  "format": "nordic-secure-dfu",
+  "sourceUrl": "https://cdn.evenreal.co/firmware/78470662745407e5855470c1e03b3daa.zip",
+  "archivedFrom": "Repository firmware archive",
+  "archivedAt": "2026-12-06T00:21:38.643Z",
+  "sourceFile": "r1-2.4.1.0002-78470662745407e5855470c1e03b3daa.zip",
+  "sourceMd5": "78470662745407e5855470c1e03b3daa",
+  "sourceSha256": "55590a31aae127a02df2de7cf4792e8b62e038758e556bd9dc60b19266611291",
+  "sourceSize": 690863,
+  "minAppVersion": "2.4.1",
+  "notes": "1. Even AI bug fixes.\n2. Fixed an issue that could interfere with other audio output devices connected to your phone.",
+  "application": {
+    "binFile": "application.bin",
+    "binSize": 690232,
+    "binSha256": "f689044edc3cdb9b087778871221ddc006a7cb08ddf0ecb0ffd14f5e3d6eac9d",
+    "datFile": "application.dat",
+    "datSize": 141,
+    "datSha256": "5182c807b4e9b71ed74933681dc8a78680ace2bbb785757da8a9048979911524"
+  },
+  "initPacket": {
+    "applicationVersion": 3,
+    "hardwareVersion": 52,
+    "softDeviceFirmwareIds": [
+      256
+    ],
+    "signed": true
+  }
+}

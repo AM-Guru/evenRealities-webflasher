@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "device": "Even Realities R1",
+  "version": "2.3.2.0008",
+  "channel": "official",
+  "trust": "official-pinned",
+  "format": "nordic-secure-dfu",
+  "sourceUrl": "https://cdn.evenreal.co/firmware/207dd6a14d69cd797ce9fbd606b34962.zip",
+  "archivedFrom": "Repository firmware archive",
+  "archivedAt": "2026-12-06T00:21:38.671Z",
+  "sourceFile": "r1-2.3.2.0008-207dd6a14d69cd797ce9fbd606b34962.zip",
+  "sourceMd5": "207dd6a14d69cd797ce9fbd606b34962",
+  "sourceSha256": "b5bdcdfb47a6d3499c44f8db0bad61fd6e5d012686aff873d436db0db315f7a9",
+  "sourceSize": 681771,
+  "minAppVersion": "2.3.2",
+  "notes": "1. Added customizable Long-press shortcuts for Even R1.\n2. Improved background connection stability.",
+  "application": {
+    "binFile": "application.bin",
+    "binSize": 681140,
+    "binSha256": "6ff00a804d5755a66a634cbe82ccc25c58bc20462afcfa79816a7d5b9ba9680d",
+    "datFile": "application.dat",
+    "datSize": 141,
+    "datSha256": "1e1adf6b7ee0125cae0a3a8ce4b8a412c8bbd82adfe4fe3e36692dd5357cf15d"
+  },
+  "initPacket": {
+    "applicationVersion": 3,
+    "hardwareVersion": 52,
+    "softDeviceFirmwareIds": [
+      256
+    ],
+    "signed": true
+  }
+}

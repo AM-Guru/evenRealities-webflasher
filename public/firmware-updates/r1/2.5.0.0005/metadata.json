@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "device": "Even Realities R1",
+  "version": "2.5.0.0005",
+  "channel": "official",
+  "trust": "official-pinned",
+  "format": "nordic-secure-dfu",
+  "sourceUrl": "https://cdn.evenreal.co/firmware/7da23f235eed6782dc4ecb3fc0fbce11.zip",
+  "archivedFrom": "Repository firmware archive",
+  "archivedAt": "2026-12-06T00:21:38.621Z",
+  "sourceFile": "r1-2.5.0.0005-7da23f235eed6782dc4ecb3fc0fbce11.zip",
+  "sourceMd5": "7da23f235eed6782dc4ecb3fc0fbce11",
+  "sourceSha256": "8f54bee3ae7eea0b3a442dd59201eedf07262a17e54130fa4e018f4cad94a0e8",
+  "sourceSize": 619883,
+  "minAppVersion": "2.5.0",
+  "notes": "1. Upgraded the health tracking algorithm for more accurate health data.\n2. Fixed an issue that could cause excessive battery drain in standby.\n3. Fixed an issue that could cause gestures to be misrecognized.",
+  "application": {
+    "binFile": "application.bin",
+    "binSize": 619252,
+    "binSha256": "2cb544e05413dec300f1b6e490af722c7e68c9b308ba085dc6353b1344a7bc1c",
+    "datFile": "application.dat",
+    "datSize": 141,
+    "datSha256": "266029c48a43382f7ccbe3a6ee07683aed2164f3a198ceaa966d96fb0c26a0d1"
+  },
+  "initPacket": {
+    "applicationVersion": 3,
+    "hardwareVersion": 52,
+    "softDeviceFirmwareIds": [
+      256
+    ],
+    "signed": true
+  }
+}

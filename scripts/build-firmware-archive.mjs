@@ -61,6 +61,39 @@ function r1Release({
 
 const R1_RELEASES = [
   r1Release({
+    version: "2.5.0.0005",
+    minAppVersion: "2.5.0",
+    notes: "1. Upgraded the health tracking algorithm for more accurate health data.\n2. Fixed an issue that could cause excessive battery drain in standby.\n3. Fixed an issue that could cause gestures to be misrecognized.",
+    size: 619883,
+    md5: "7da23f235eed6782dc4ecb3fc0fbce11",
+    sha256: "8f54bee3ae7eea0b3a442dd59201eedf07262a17e54130fa4e018f4cad94a0e8",
+    binSize: 619252,
+    binSha256: "2cb544e05413dec300f1b6e490af722c7e68c9b308ba085dc6353b1344a7bc1c",
+    datSha256: "266029c48a43382f7ccbe3a6ee07683aed2164f3a198ceaa966d96fb0c26a0d1",
+  }),
+  r1Release({
+    version: "2.4.1.0002",
+    minAppVersion: "2.4.1",
+    notes: "1. Even AI bug fixes.\n2. Fixed an issue that could interfere with other audio output devices connected to your phone.",
+    size: 690863,
+    md5: "78470662745407e5855470c1e03b3daa",
+    sha256: "55590a31aae127a02df2de7cf4792e8b62e038758e556bd9dc60b19266611291",
+    binSize: 690232,
+    binSha256: "f689044edc3cdb9b087778871221ddc006a7cb08ddf0ecb0ffd14f5e3d6eac9d",
+    datSha256: "5182c807b4e9b71ed74933681dc8a78680ace2bbb785757da8a9048979911524",
+  }),
+  r1Release({
+    version: "2.3.2.0008",
+    minAppVersion: "2.3.2",
+    notes: "1. Added customizable Long-press shortcuts for Even R1.\n2. Improved background connection stability.",
+    size: 681771,
+    md5: "207dd6a14d69cd797ce9fbd606b34962",
+    sha256: "b5bdcdfb47a6d3499c44f8db0bad61fd6e5d012686aff873d436db0db315f7a9",
+    binSize: 681140,
+    binSha256: "6ff00a804d5755a66a634cbe82ccc25c58bc20462afcfa79816a7d5b9ba9680d",
+    datSha256: "1e1adf6b7ee0125cae0a3a8ce4b8a412c8bbd82adfe4fe3e36692dd5357cf15d",
+  }),
+  r1Release({
     version: "2.3.2.0007",
     minAppVersion: "2.3.2",
     notes: "1. Added customizable Long-press shortcuts for Even R1.\n2. Improved background connection stability.",
@@ -230,6 +263,27 @@ const HARDWARE_VALIDATED_TEMPLE_IMAGES = new Set([
   "f4dfb0b49ad3de3c2daf17f8a27a157c3dc98411d6a0d3ab2cfd0918f41b9afa",
 ]);
 const RELEASES = [
+  {
+    version: "2.5.0.14",
+    hash: "c012331bc3a6f6842c0a999cf7df27c5",
+    sha256: "f6a55cd1826634830cf054897c9e8dbfa56705054db7e71bafaef1af608b652e",
+    size: 4591169,
+    notes: "1. Added support for Muse, Grok Bot, Hark Pro, and custom agents in Even AI.\n2. Redesigned the Health widget on the Dashboard to show more detailed sleep data.\n3. Added support for Dashboard widgets from installed Even Hub plug-ins.",
+  },
+  {
+    version: "2.4.1.4",
+    hash: "25574db9f32a7b111cf5e93b1a366c46",
+    sha256: "1706cf2fecf787a101a97e0abeb7646b55a5964cbcf1cb1c2015564d48bbe306",
+    size: 4497309,
+    notes: "1. Even AI bug fixes.\n2. Fixed an issue that could interfere with other audio output devices connected to your phone.",
+  },
+  {
+    version: "2.4.0.24",
+    hash: "a0d486afe862a9121657477b98667c95",
+    sha256: "363198f8d543a5c1181d8a213e9077285cb865700a1885c8dc7c1b9324fd0e05",
+    size: 4482361,
+    notes: "Try our latest AI features in Beta and help shape what comes next.\n1. Conversate Pro Mode (Beta) delivers smarter AI Cues during conversations and deeper Insights afterward.\n2. Even AI expands what you can do with AI and offers a more natural way to interact with Even G2.\nNote: The new Even AI experience requires firmware v2.4.0 on Even G2.",
+  },
   {
     version: "2.3.2.14",
     hash: "7892790e40cffbae6db8a635b335e17f",

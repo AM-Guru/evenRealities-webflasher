@@ -1,8 +1,230 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-09T19:06:20.420Z",
+  "generatedAt": "2026-12-06T00:21:39.111Z",
   "source": "Even Realities CDN and release evidence included in this repository",
   "releases": [
+    {
+      "id": "g2-official-2.5.0.14",
+      "channel": "official",
+      "trust": "official-pinned",
+      "hardwareValidated": false,
+      "version": "2.5.0.14",
+      "internalVersion": "2.5.0.14",
+      "reportedVersion": "2.5.0.14",
+      "baseVersion": null,
+      "notes": "1. Added support for Muse, Grok Bot, Hark Pro, and custom agents in Even AI.\n2. Redesigned the Health widget on the Dashboard to show more detailed sleep data.\n3. Added support for Dashboard widgets from installed Even Hub plug-ins.",
+      "capabilities": [],
+      "recoveryTarget": "case-and-glasses-bundle",
+      "caseRecoveryEligible": true,
+      "caseVersion": "1.2.57",
+      "url": "/firmware-updates/g2/2.5.0.14/c012331bc3a6f6842c0a999cf7df27c5.bin",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/c012331bc3a6f6842c0a999cf7df27c5.bin",
+      "fileName": "c012331bc3a6f6842c0a999cf7df27c5.bin",
+      "size": 4591169,
+      "md5": "c012331bc3a6f6842c0a999cf7df27c5",
+      "sha256": "f6a55cd1826634830cf054897c9e8dbfa56705054db7e71bafaef1af608b652e",
+      "patchUrl": null,
+      "patchSha256": null,
+      "archivedFrom": "Repository firmware archive",
+      "mainFirmware": {
+        "runBase": "0x00438000",
+        "installedImageSize": 3808084,
+        "installedImageEnd": "0x007d9b54",
+        "crc32": "931f99b6"
+      },
+      "components": [
+        {
+          "name": "firmware/codec.bin",
+          "typeId": 4,
+          "size": 329884,
+          "crc32c": "92771122",
+          "sha256": "e5991247f9119b3f18d79af71f38c7ec744b323adea8ae01853fe3debaa0d4eb"
+        },
+        {
+          "name": "firmware/ble_em9305.bin",
+          "typeId": 5,
+          "size": 211948,
+          "crc32c": "c074baf7",
+          "sha256": "91a38f7fc05555f86181ecb22b363e3239bfcaaa2ff6171e98524ae64821eca9"
+        },
+        {
+          "name": "firmware/touch.bin",
+          "typeId": 3,
+          "size": 34720,
+          "crc32c": "903ca49a",
+          "sha256": "c14456cd4d432815d79700b251c9a575f75c76a3710f4148c0df6ddba4cb7ba2"
+        },
+        {
+          "name": "firmware/box.bin",
+          "typeId": 6,
+          "size": 55784,
+          "crc32c": "7d443be0",
+          "sha256": "36ca0c13558f252af286ae2b36b5e576d087d21d37b15d778e7da9f502a70374"
+        },
+        {
+          "name": "ota/s200_bootloader.bin",
+          "typeId": 1,
+          "size": 149773,
+          "crc32c": "516caf63",
+          "sha256": "ecb91896234392e2b98ec80b1ac3ebf4aa27726d3cbed10927edf0b44d83d665"
+        },
+        {
+          "name": "ota/s200_firmware_ota.bin",
+          "typeId": 0,
+          "size": 3808116,
+          "crc32c": "cd6b4d2f",
+          "sha256": "9cdff7b287143c97ab47defa8f39a13b9aa5899c0b2847420770861d28ebffd9"
+        }
+      ]
+    },
+    {
+      "id": "g2-official-2.4.1.4",
+      "channel": "official",
+      "trust": "official-pinned",
+      "hardwareValidated": false,
+      "version": "2.4.1.4",
+      "internalVersion": "2.4.1.4",
+      "reportedVersion": "2.4.1.4",
+      "baseVersion": null,
+      "notes": "1. Even AI bug fixes.\n2. Fixed an issue that could interfere with other audio output devices connected to your phone.",
+      "capabilities": [],
+      "recoveryTarget": "case-and-glasses-bundle",
+      "caseRecoveryEligible": true,
+      "caseVersion": "1.2.57",
+      "url": "/firmware-updates/g2/2.4.1.4/25574db9f32a7b111cf5e93b1a366c46.bin",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/25574db9f32a7b111cf5e93b1a366c46.bin",
+      "fileName": "25574db9f32a7b111cf5e93b1a366c46.bin",
+      "size": 4497309,
+      "md5": "25574db9f32a7b111cf5e93b1a366c46",
+      "sha256": "1706cf2fecf787a101a97e0abeb7646b55a5964cbcf1cb1c2015564d48bbe306",
+      "patchUrl": null,
+      "patchSha256": null,
+      "archivedFrom": "Repository firmware archive",
+      "mainFirmware": {
+        "runBase": "0x00438000",
+        "installedImageSize": 3714760,
+        "installedImageEnd": "0x007c2ec8",
+        "crc32": "e2f03d7e"
+      },
+      "components": [
+        {
+          "name": "firmware/codec.bin",
+          "typeId": 4,
+          "size": 329348,
+          "crc32c": "6ad67fab",
+          "sha256": "657e349272a7e509973701c6bc48e2a3f9cd25ad93d38018c06e71a2e092a4f1"
+        },
+        {
+          "name": "firmware/ble_em9305.bin",
+          "typeId": 5,
+          "size": 211948,
+          "crc32c": "c074baf7",
+          "sha256": "91a38f7fc05555f86181ecb22b363e3239bfcaaa2ff6171e98524ae64821eca9"
+        },
+        {
+          "name": "firmware/touch.bin",
+          "typeId": 3,
+          "size": 34720,
+          "crc32c": "903ca49a",
+          "sha256": "c14456cd4d432815d79700b251c9a575f75c76a3710f4148c0df6ddba4cb7ba2"
+        },
+        {
+          "name": "firmware/box.bin",
+          "typeId": 6,
+          "size": 55784,
+          "crc32c": "7d443be0",
+          "sha256": "36ca0c13558f252af286ae2b36b5e576d087d21d37b15d778e7da9f502a70374"
+        },
+        {
+          "name": "ota/s200_bootloader.bin",
+          "typeId": 1,
+          "size": 149773,
+          "crc32c": "516caf63",
+          "sha256": "ecb91896234392e2b98ec80b1ac3ebf4aa27726d3cbed10927edf0b44d83d665"
+        },
+        {
+          "name": "ota/s200_firmware_ota.bin",
+          "typeId": 0,
+          "size": 3714792,
+          "crc32c": "a1649afd",
+          "sha256": "2c158cad4ebf494bde29d142ce7f3c0e2158a41a333156fbd55726851d6274dc"
+        }
+      ]
+    },
+    {
+      "id": "g2-official-2.4.0.24",
+      "channel": "official",
+      "trust": "official-pinned",
+      "hardwareValidated": false,
+      "version": "2.4.0.24",
+      "internalVersion": "2.4.0.24",
+      "reportedVersion": "2.4.0.24",
+      "baseVersion": null,
+      "notes": "Try our latest AI features in Beta and help shape what comes next.\n1. Conversate Pro Mode (Beta) delivers smarter AI Cues during conversations and deeper Insights afterward.\n2. Even AI expands what you can do with AI and offers a more natural way to interact with Even G2.\nNote: The new Even AI experience requires firmware v2.4.0 on Even G2.",
+      "capabilities": [],
+      "recoveryTarget": "case-and-glasses-bundle",
+      "caseRecoveryEligible": true,
+      "caseVersion": "1.2.57",
+      "url": "/firmware-updates/g2/2.4.0.24/a0d486afe862a9121657477b98667c95.bin",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/a0d486afe862a9121657477b98667c95.bin",
+      "fileName": "a0d486afe862a9121657477b98667c95.bin",
+      "size": 4482361,
+      "md5": "a0d486afe862a9121657477b98667c95",
+      "sha256": "363198f8d543a5c1181d8a213e9077285cb865700a1885c8dc7c1b9324fd0e05",
+      "patchUrl": null,
+      "patchSha256": null,
+      "archivedFrom": "Repository firmware archive",
+      "mainFirmware": {
+        "runBase": "0x00438000",
+        "installedImageSize": 3700068,
+        "installedImageEnd": "0x007bf564",
+        "crc32": "971f4516"
+      },
+      "components": [
+        {
+          "name": "firmware/codec.bin",
+          "typeId": 4,
+          "size": 329092,
+          "crc32c": "29390051",
+          "sha256": "a85dd9988c13b8e113b9882caa901b5d0eb038769dd4042a3a435e852436413e"
+        },
+        {
+          "name": "firmware/ble_em9305.bin",
+          "typeId": 5,
+          "size": 211948,
+          "crc32c": "c074baf7",
+          "sha256": "91a38f7fc05555f86181ecb22b363e3239bfcaaa2ff6171e98524ae64821eca9"
+        },
+        {
+          "name": "firmware/touch.bin",
+          "typeId": 3,
+          "size": 34720,
+          "crc32c": "903ca49a",
+          "sha256": "c14456cd4d432815d79700b251c9a575f75c76a3710f4148c0df6ddba4cb7ba2"
+        },
+        {
+          "name": "firmware/box.bin",
+          "typeId": 6,
+          "size": 55784,
+          "crc32c": "7d443be0",
+          "sha256": "36ca0c13558f252af286ae2b36b5e576d087d21d37b15d778e7da9f502a70374"
+        },
+        {
+          "name": "ota/s200_bootloader.bin",
+          "typeId": 1,
+          "size": 149773,
+          "crc32c": "516caf63",
+          "sha256": "ecb91896234392e2b98ec80b1ac3ebf4aa27726d3cbed10927edf0b44d83d665"
+        },
+        {
+          "name": "ota/s200_firmware_ota.bin",
+          "typeId": 0,
+          "size": 3700100,
+          "crc32c": "c4b3b51a",
+          "sha256": "33f9eb7a47f996b8bcf34ac9df8bc2f7b698a6512cbf370d25b3215ad0dde298"
+        }
+      ]
+    },
     {
       "id": "g2-official-2.3.2.14",
       "channel": "official",
@@ -1323,6 +1545,105 @@
     }
   ],
   "ringReleases": [
+    {
+      "id": "r1-official-2.5.0.0005",
+      "displayName": "Official R1 2.5.0.0005",
+      "channel": "official",
+      "trust": "official-pinned",
+      "version": "2.5.0.0005",
+      "format": "nordic-secure-dfu",
+      "url": "/firmware-updates/r1/2.5.0.0005/r1-2.5.0.0005-7da23f235eed6782dc4ecb3fc0fbce11.zip",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/7da23f235eed6782dc4ecb3fc0fbce11.zip",
+      "fileName": "r1-2.5.0.0005-7da23f235eed6782dc4ecb3fc0fbce11.zip",
+      "size": 619883,
+      "md5": "7da23f235eed6782dc4ecb3fc0fbce11",
+      "sha256": "8f54bee3ae7eea0b3a442dd59201eedf07262a17e54130fa4e018f4cad94a0e8",
+      "archivedFrom": "Repository firmware archive",
+      "minAppVersion": "2.5.0",
+      "notes": "1. Upgraded the health tracking algorithm for more accurate health data.\n2. Fixed an issue that could cause excessive battery drain in standby.\n3. Fixed an issue that could cause gestures to be misrecognized.",
+      "application": {
+        "binFile": "application.bin",
+        "binSize": 619252,
+        "binSha256": "2cb544e05413dec300f1b6e490af722c7e68c9b308ba085dc6353b1344a7bc1c",
+        "datFile": "application.dat",
+        "datSize": 141,
+        "datSha256": "266029c48a43382f7ccbe3a6ee07683aed2164f3a198ceaa966d96fb0c26a0d1"
+      },
+      "initPacket": {
+        "applicationVersion": 3,
+        "hardwareVersion": 52,
+        "softDeviceFirmwareIds": [
+          256
+        ],
+        "signed": true
+      }
+    },
+    {
+      "id": "r1-official-2.4.1.0002",
+      "displayName": "Official R1 2.4.1.0002",
+      "channel": "official",
+      "trust": "official-pinned",
+      "version": "2.4.1.0002",
+      "format": "nordic-secure-dfu",
+      "url": "/firmware-updates/r1/2.4.1.0002/r1-2.4.1.0002-78470662745407e5855470c1e03b3daa.zip",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/78470662745407e5855470c1e03b3daa.zip",
+      "fileName": "r1-2.4.1.0002-78470662745407e5855470c1e03b3daa.zip",
+      "size": 690863,
+      "md5": "78470662745407e5855470c1e03b3daa",
+      "sha256": "55590a31aae127a02df2de7cf4792e8b62e038758e556bd9dc60b19266611291",
+      "archivedFrom": "Repository firmware archive",
+      "minAppVersion": "2.4.1",
+      "notes": "1. Even AI bug fixes.\n2. Fixed an issue that could interfere with other audio output devices connected to your phone.",
+      "application": {
+        "binFile": "application.bin",
+        "binSize": 690232,
+        "binSha256": "f689044edc3cdb9b087778871221ddc006a7cb08ddf0ecb0ffd14f5e3d6eac9d",
+        "datFile": "application.dat",
+        "datSize": 141,
+        "datSha256": "5182c807b4e9b71ed74933681dc8a78680ace2bbb785757da8a9048979911524"
+      },
+      "initPacket": {
+        "applicationVersion": 3,
+        "hardwareVersion": 52,
+        "softDeviceFirmwareIds": [
+          256
+        ],
+        "signed": true
+      }
+    },
+    {
+      "id": "r1-official-2.3.2.0008",
+      "displayName": "Official R1 2.3.2.0008",
+      "channel": "official",
+      "trust": "official-pinned",
+      "version": "2.3.2.0008",
+      "format": "nordic-secure-dfu",
+      "url": "/firmware-updates/r1/2.3.2.0008/r1-2.3.2.0008-207dd6a14d69cd797ce9fbd606b34962.zip",
+      "sourceUrl": "https://cdn.evenreal.co/firmware/207dd6a14d69cd797ce9fbd606b34962.zip",
+      "fileName": "r1-2.3.2.0008-207dd6a14d69cd797ce9fbd606b34962.zip",
+      "size": 681771,
+      "md5": "207dd6a14d69cd797ce9fbd606b34962",
+      "sha256": "b5bdcdfb47a6d3499c44f8db0bad61fd6e5d012686aff873d436db0db315f7a9",
+      "archivedFrom": "Repository firmware archive",
+      "minAppVersion": "2.3.2",
+      "notes": "1. Added customizable Long-press shortcuts for Even R1.\n2. Improved background connection stability.",
+      "application": {
+        "binFile": "application.bin",
+        "binSize": 681140,
+        "binSha256": "6ff00a804d5755a66a634cbe82ccc25c58bc20462afcfa79816a7d5b9ba9680d",
+        "datFile": "application.dat",
+        "datSize": 141,
+        "datSha256": "1e1adf6b7ee0125cae0a3a8ce4b8a412c8bbd82adfe4fe3e36692dd5357cf15d"
+      },
+      "initPacket": {
+        "applicationVersion": 3,
+        "hardwareVersion": 52,
+        "softDeviceFirmwareIds": [
+          256
+        ],
+        "signed": true
+      }
+    },
     {
       "id": "r1-official-2.3.2.0007",
       "displayName": "Official R1 2.3.2.0007",

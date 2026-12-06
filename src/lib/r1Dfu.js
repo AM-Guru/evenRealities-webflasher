@@ -37,6 +37,33 @@ function pinnedR1Release({
 
 export const R1_PINNED_RELEASES = Object.freeze([
   pinnedR1Release({
+    version: "2.5.0.0005",
+    size: 619883,
+    md5: "7da23f235eed6782dc4ecb3fc0fbce11",
+    sha256: "8f54bee3ae7eea0b3a442dd59201eedf07262a17e54130fa4e018f4cad94a0e8",
+    binSize: 619252,
+    binSha256: "2cb544e05413dec300f1b6e490af722c7e68c9b308ba085dc6353b1344a7bc1c",
+    datSha256: "266029c48a43382f7ccbe3a6ee07683aed2164f3a198ceaa966d96fb0c26a0d1",
+  }),
+  pinnedR1Release({
+    version: "2.4.1.0002",
+    size: 690863,
+    md5: "78470662745407e5855470c1e03b3daa",
+    sha256: "55590a31aae127a02df2de7cf4792e8b62e038758e556bd9dc60b19266611291",
+    binSize: 690232,
+    binSha256: "f689044edc3cdb9b087778871221ddc006a7cb08ddf0ecb0ffd14f5e3d6eac9d",
+    datSha256: "5182c807b4e9b71ed74933681dc8a78680ace2bbb785757da8a9048979911524",
+  }),
+  pinnedR1Release({
+    version: "2.3.2.0008",
+    size: 681771,
+    md5: "207dd6a14d69cd797ce9fbd606b34962",
+    sha256: "b5bdcdfb47a6d3499c44f8db0bad61fd6e5d012686aff873d436db0db315f7a9",
+    binSize: 681140,
+    binSha256: "6ff00a804d5755a66a634cbe82ccc25c58bc20462afcfa79816a7d5b9ba9680d",
+    datSha256: "1e1adf6b7ee0125cae0a3a8ce4b8a412c8bbd82adfe4fe3e36692dd5357cf15d",
+  }),
+  pinnedR1Release({
     version: "2.3.2.0007",
     size: 680943,
     md5: "08c07d8c031abee712a7f92dec304067",
